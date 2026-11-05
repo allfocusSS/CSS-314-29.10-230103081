@@ -1,0 +1,10 @@
+{
+  "alpha_unconstrained": 0.5756313743011512,
+  "fit_rmse_speedup": 0.4005248450045088,
+  "regression": "min Σ[S_observed(P) - (P - alpha(P-1))]^2; intercept fixed by S(1)=1",
+  "baseline_single_process_mean_seconds": 0.1370464148,
+  "baseline_single_process_sem_seconds": 0.0016898052114610246,
+  "speedup_definition": "P*mean(T1)/mean(TP) for P times more integration samples",
+  "units": "seconds; speedup dimensionless",
+  "note": "Unconstrained alpha may be negative or >1 from noise, oversubscription, or violated model assumptions. Do not hide it with clipping."
+}

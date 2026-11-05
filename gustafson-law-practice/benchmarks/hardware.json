@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-11-05T09:48:03.465163+00:00",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "system": "Linux",
+  "machine": "x86_64",
+  "python": "3.13.5",
+  "logical_cpu_count_os": 5,
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cache_hierarchy": "L1 Data 48K; L1 Instruction 32K; L2 Unified 2048K; L3 Unified 266240K",
+  "memory_channels": "Not reliably detectable from portable userspace",
+  "measurement_environment": "This machine, not necessarily the submitter's local computer",
+  "cpus_in_affinity": 5,
+  "cgroup_cpu_max": "400000 100000",
+  "workers_tested": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "samples_per_worker": 1200000,
+  "runs": 5,
+  "warmup_rounds": 1,
+  "parallel_backend": "ProcessPoolExecutor (multiprocessing)",
+  "time_method": "perf_counter around task dispatch through completion; workers prewarmed"
+}
