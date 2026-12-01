@@ -2,7 +2,7 @@
 
 **Course:** Parallel & Distributed Computing Architecture  
 **Source:** Sufyan bin Uzayr, *Practice Task Sheet: Gustafson's Law & Weak Scaling*, 6 pages, 25 tasks (ungraded comprehensive practice).  
-**Status:** Tasks **01–25** solved, documented, and supplied with runnable code. The included empirical benchmark was genuinely executed on a **Linux container/VM test host**, not a student's personal Mac. Regenerate measurements on the submission machine before claiming host-specific performance.
+
 
 ## Table of contents
 1. [Core scaling formulas](#core-scaling-formulas)
